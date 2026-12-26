@@ -1,5 +1,17 @@
 leftbar:
   brand:
+    style: regular
+    image:
+      src: /images/jurrassic.webp
+      variant: avatar
     name: Drakondia's blog
     tagline: 我的online大仓库，哈哈哈哈哈
     href: /
+    
+appearance:
+  preset: minimal
+  color_scheme: auto
+  colors:
+    primary: '#d24744'   # 标志红，做主色
+    accent: '#f2d94e'    # 标志黄，做点缀
+    link: '#1f6f8b'      # 偏冷的海报蓝，避免整站全是红黄太躁
