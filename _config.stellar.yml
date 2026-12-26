@@ -12,6 +12,6 @@ appearance:
   preset: minimal
   color_scheme: auto
   colors:
-    primary: '#d24744'   # 标志红，做主色
-    accent: '#f2d94e'    # 标志黄，做点缀
-    link: '#1f6f8b'      # 偏冷的海报蓝，避免整站全是红黄太躁
+     primary: '#c94c3d'   # 略压暗的红
+     accent: '#e8c84a'    # 复古黄
+     link: '#2e7d8f'      # 冷色链接
